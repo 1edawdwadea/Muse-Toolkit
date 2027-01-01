@@ -25,8 +25,8 @@
 ## 安装
 
 ```bash
-git clone https://github.com/<your-name>/muse-toolkit.git
-cd muse-toolkit
+git clone https://github.com/1edawdwadea/Muse-Toolkit.git
+cd Muse-Toolkit
 
 # 把全部技能装进 Muse 的自定义技能目录（已存在的不覆盖）
 python3 -m muse_toolkit install --dest ~/workspace/custom-skills
